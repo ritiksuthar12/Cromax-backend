@@ -971,3 +971,193 @@ kbd {
     line-height: 1.5;
   }
 }
+
+.theme-toggle {
+  display: grid;
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 1px solid #30313d;
+  border-radius: 10px;
+  background: #1b1c24;
+  color: #b7b5c3;
+  cursor: pointer;
+  transition: background 150ms ease, border-color 150ms ease, color 150ms ease, transform 150ms ease;
+}
+
+.theme-toggle:hover {
+  border-color: #65558a;
+  background: #24232f;
+  color: #f0eef7;
+  transform: translateY(-1px);
+}
+
+.theme-icon {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+:root[data-theme="dark"] .theme-icon-sun,
+:root:not([data-theme]) .theme-icon-sun {
+  display: none;
+}
+
+:root[data-theme="light"] .theme-icon-moon {
+  display: none;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --accent: #7b63a9;
+  --line: #e5e3dc;
+  --muted: #77746d;
+}
+
+:root[data-theme="light"] body {
+  background:
+    radial-gradient(ellipse at 68% 12%, rgba(167, 139, 250, 0.12), transparent 38%),
+    #f7f7f4;
+  color: #35363b;
+}
+
+:root[data-theme="light"] .app-shell {
+  background: rgba(255, 255, 255, 0.72);
+}
+
+:root[data-theme="light"] .sidebar,
+:root[data-theme="light"] .topbar {
+  background: rgba(250, 250, 247, 0.94);
+}
+
+:root[data-theme="light"] .sidebar {
+  border-right-color: #e5e3dc;
+}
+
+:root[data-theme="light"] .brand,
+:root[data-theme="light"] .assistant-identity strong,
+:root[data-theme="light"] .welcome h1,
+:root[data-theme="light"] .composer textarea {
+  color: #35362f;
+}
+
+:root[data-theme="light"] .new-chat-button {
+  border-color: #e4e2dc;
+  background: #fff;
+  color: #464640;
+}
+
+:root[data-theme="light"] .new-chat-button:hover {
+  border-color: #cbd4c8;
+  background: #fbfcfa;
+}
+
+:root[data-theme="light"] .sidebar-note,
+:root[data-theme="light"] .topbar-caption,
+:root[data-theme="light"] .theme-toggle,
+:root[data-theme="light"] .composer {
+  border-color: #e4e2dc;
+  background: rgba(255, 255, 255, 0.94);
+}
+
+:root[data-theme="light"] .sidebar-note p,
+:root[data-theme="light"] .sidebar-footer,
+:root[data-theme="light"] .online-label,
+:root[data-theme="light"] .topbar-caption,
+:root[data-theme="light"] .welcome-copy,
+:root[data-theme="light"] .composer-hint,
+:root[data-theme="light"] kbd {
+  color: #85827b;
+}
+
+:root[data-theme="light"] .topbar {
+  border-bottom-color: #e5e3dc;
+}
+
+:root[data-theme="light"] .topbar-caption,
+:root[data-theme="light"] .theme-toggle,
+:root[data-theme="light"] .sidebar-toggle {
+  color: #77746d;
+}
+
+:root[data-theme="light"] .topbar-caption i,
+:root[data-theme="light"] .theme-toggle {
+  box-shadow: none;
+}
+
+:root[data-theme="light"] .sidebar-toggle:hover,
+:root[data-theme="light"] .theme-toggle:hover {
+  border-color: #cbd4c8;
+  background: #f7f8f5;
+  color: #55584f;
+}
+
+:root[data-theme="light"] .avatar {
+  color: #6f886e;
+  background: #eaf0e8;
+}
+
+:root[data-theme="light"] .welcome-avatar {
+  box-shadow: 0 0 0 8px rgba(234, 240, 232, 0.55);
+}
+
+:root[data-theme="light"] .eyebrow {
+  color: #859282;
+}
+
+:root[data-theme="light"] .message-bubble {
+  border-color: #e9e7e2;
+  background: rgba(255, 255, 255, 0.92);
+  color: #45443f;
+}
+
+:root[data-theme="light"] .message.assistant .message-bubble strong {
+  color: #45443f;
+}
+
+:root[data-theme="light"] .message.user .message-bubble,
+:root[data-theme="light"] .send-button {
+  border-color: #687f69;
+  background: #687f69;
+  color: #fff;
+}
+
+:root[data-theme="light"] .send-button:hover:not(:disabled) {
+  background: #58715a;
+}
+
+:root[data-theme="light"] .composer {
+  box-shadow: 0 5px 20px rgba(46, 45, 37, 0.035);
+}
+
+:root[data-theme="light"] .composer:focus-within {
+  border-color: #b7c5b5;
+  box-shadow: 0 5px 22px rgba(88, 112, 88, 0.09);
+}
+
+@media (max-width: 800px), (max-height: 500px) and (max-width: 1000px) {
+  :root[data-theme="light"] .sidebar {
+    border-right-color: #e5e3dc;
+  }
+
+  :root[data-theme="light"] .sidebar-backdrop {
+    background: rgba(70, 72, 67, 0.28);
+  }
+}
+
+@media (max-width: 420px) {
+  .theme-toggle {
+    width: 34px;
+    height: 36px;
+  }
+}
+
+@media (max-width: 800px), (max-height: 500px) and (max-width: 1000px) {
+  .theme-toggle {
+    margin-left: auto;
+  }
+}
