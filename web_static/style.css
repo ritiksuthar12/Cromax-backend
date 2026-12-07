@@ -387,6 +387,7 @@ button {
   outline: 0;
   background: transparent;
   color: #373630;
+  caret-color: var(--accent);
   font-size: 13px;
   line-height: 1.55;
 }
@@ -627,10 +628,6 @@ kbd {
 .composer textarea {
   color: #efedf5;
   caret-color: var(--accent);
-}
-
-.composer textarea:placeholder-shown {
-  caret-color: transparent;
 }
 
 .composer textarea::placeholder {
